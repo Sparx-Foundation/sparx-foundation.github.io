@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sparx Foundation: security tools and research, published with source</title>
-<meta name="description" content="Security tools and research from the Sparx Foundation, published with source. Windows internals, kernel drivers, hardware identity and cryptography.">
+<meta name="description" content="Security tools and research from the Sparx Foundation, published with source. Windows internals, kernel drivers, hardware identity, reverse engineering and cryptography.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#121211">
 <link rel="canonical" href="https://sparx.foundation/">
@@ -19,108 +19,98 @@
 <link rel="preload" href="assets/fonts/AtkinsonHyperlegibleMono-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/AtkinsonHyperlegibleNext-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sparx Foundation","url":"https://sparx.foundation/","logo":"https://sparx.foundation/sparx.png","email":"contact@sparx.foundation","sameAs":["https://github.com/Sparx-Foundation"],"description":"Security tools and research, published with source. Windows internals, kernel drivers, hardware identity and cryptography."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sparx Foundation","url":"https://sparx.foundation/","logo":"https://sparx.foundation/sparx.png","email":"contact@sparx.foundation","sameAs":["https://github.com/Sparx-Foundation"]}</script>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
 
 <header class="head"><div class="wrap bar">
-  <a class="brand" href="#top" aria-label="Sparx Foundation, start of page">
-    <img src="assets/sparx-mark.png" alt="" width="24" height="24">
-    <span>SPARX-FOUNDATION<span class="dim">(7)</span></span>
-  </a>
-  <nav class="nav" aria-label="Main">
+  <a class="brand" href="#top"><img src="assets/sparx-mark.png" alt="" width="22" height="22">sparx foundation</a>
+  <nav aria-label="Main">
     <a href="#research">research</a>
     <a href="#projects">projects</a>
     <a href="#about">about</a>
+    <a href="https://github.com/Sparx-Foundation" rel="noopener noreferrer">github ↗</a>
   </nav>
-  <a class="btn-outline btn-sm" href="https://github.com/Sparx-Foundation" rel="noopener noreferrer">github ↗</a>
 </div></header>
 
-<main id="top">
-  <section class="wrap hero" aria-labelledby="hero-title">
-    <div class="hero-text">
-      <p class="eyebrow">Low-level security · Open source</p>
-      <h1 class="display" id="hero-title">Security tools and research, published with source.</h1>
-      <p class="lead">Windows internals, kernel drivers, hardware identity and cryptography. We publish what we build so others can read it, check it and reuse it.</p>
-      <div class="actions">
-        <a class="btn" href="#projects">Browse the projects</a>
-        <a class="btn-outline" href="https://github.com/Sparx-Foundation" rel="noopener noreferrer">Open GitHub ↗</a>
-      </div>
-    </div>
-
-    <figure class="window hero-window" aria-labelledby="man-cap">
-      <div class="window-bar"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span id="man-cap">man 7 sparx-foundation</span></div>
-      <div class="term">
-        <p class="term-cmd"><span class="prompt" aria-hidden="true">$</span> man 7 sparx-foundation</p>
-        <p class="term-h">NAME</p>
-        <p class="term-body">sparx-foundation &ndash; security tools and research, published with source</p>
-        <dl class="kv">
-          <div><dt>SCOPE</dt><dd>windows internals, kernel drivers, hardware identity, cryptography</dd></div>
-          <div><dt>SOURCE</dt><dd><a href="https://github.com/Sparx-Foundation" rel="noopener noreferrer">github.com/Sparx-Foundation</a></dd></div>
-          <div><dt>LICENSE</dt><dd><a href="https://github.com/Sparx-Foundation/FOUL" rel="noopener noreferrer">FOUL</a>, unless a repo says otherwise</dd></div>
-          <div><dt>CONTACT</dt><dd><a href="mailto:contact@sparx.foundation">contact@sparx.foundation</a></dd></div>
-        </dl>
-        <p class="term-cmd last"><span class="prompt" aria-hidden="true">$</span> <span class="cursor" aria-hidden="true"></span></p>
-      </div>
-    </figure>
-  </section>
-
-  <section class="wrap section line" id="research" aria-labelledby="research-title">
-    <p class="eyebrow">Research</p>
-    <h2 class="title" id="research-title">What we work on.</h2>
-    <dl class="areas">
-      <div><dt><span class="num">01</span>kernel</dt><dd>Windows drivers and kernel debugging. How the HAL, memory mapping and hypervisors behave in practice, not only on paper.</dd></div>
-      <div><dt><span class="num">02</span>identity</dt><dd>Hardware IDs that can bind a licence to a machine without handing out its serial numbers, and that still hold up against spoofers.</dd></div>
-      <div><dt><span class="num">03</span>crypto</dt><dd>PKI, distributed trust and protocol design.</dd></div>
-      <div><dt><span class="num">04</span>reversing</dt><dd>Taking binaries apart with Ghidra and our own scripts to see what they actually do.</dd></div>
+<main id="top" class="wrap">
+  <section class="intro">
+    <h1>Security tools and research, published with source.</h1>
+    <dl class="meta">
+      <dt>scope</dt><dd>windows internals, kernel drivers, hardware identity, reverse engineering, cryptography</dd>
+      <dt>source</dt><dd><a href="https://github.com/Sparx-Foundation" rel="noopener noreferrer">github.com/Sparx-Foundation</a></dd>
+      <dt>license</dt><dd><a href="https://github.com/Sparx-Foundation/FOUL" rel="noopener noreferrer">FOUL</a>, unless a repo says otherwise</dd>
+      <dt>contact</dt><dd><a href="mailto:contact@sparx.foundation">contact@sparx.foundation</a></dd>
     </dl>
   </section>
 
-  <section class="wrap section line" id="projects" aria-labelledby="projects-title">
-    <p class="eyebrow">Projects</p>
-    <h2 class="title" id="projects-title">What we publish.</h2>
-    <div class="window table-window">
-      <div class="window-bar"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span aria-hidden="true">ls -l ~/sparx-foundation</span></div>
-      <table>
-        <thead>
-          <tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Lang</th><th scope="col">License</th><th scope="col">Status</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row"><a href="https://github.com/Sparx-Foundation/KEYED-HWID" rel="noopener noreferrer">KEYED-HWID ↗</a></th>
-            <td data-k="type">library</td><td data-k="lang">Rust</td><td data-k="license">Apache-2.0</td>
-            <td><span class="status active"><i aria-hidden="true"></i>active</span></td>
-          </tr>
-          <tr class="desc"><td colspan="5">Hardware ID for Rust that never stores raw serials. Each component is hashed with a key, and a machine is still recognised after a disk or network card swap.</td></tr>
-          <tr>
-            <th scope="row"><span class="plain">HWID Lab</span></th>
-            <td data-k="type">test harness</td><td data-k="lang">Rust</td><td data-k="license">MIT / Apache-2.0</td>
-            <td><span class="status dev"><i aria-hidden="true"></i>in development</span></td>
-          </tr>
-          <tr class="desc"><td colspan="5">Tests whether KEYED-HWID notices spoofed, cloned or replayed hardware IDs. 17 scenarios, from a new SSD to a full spoof. Read-only: it never changes the system, altered values only exist in memory.</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section id="research" aria-labelledby="research-title">
+    <h2 id="research-title">Research</h2>
+    <dl class="defs">
+      <dt>kernel</dt>
+      <dd>Windows drivers and kernel debugging. How the HAL, memory mapping and hypervisors behave in practice, not only on paper.</dd>
+      <dt>identity</dt>
+      <dd>Hardware IDs that can bind a licence to a machine without handing out its serial numbers, and that still hold up against spoofers.</dd>
+      <dt>crypto</dt>
+      <dd>PKI, distributed trust and protocol design.</dd>
+      <dt>reversing</dt>
+      <dd>Taking binaries apart with Ghidra and our own tools to see what they actually do.</dd>
+    </dl>
   </section>
 
-  <section class="band" id="about" aria-labelledby="about-title"><div class="wrap band-inner">
-    <div>
-      <p class="eyebrow">About</p>
-      <h2 class="title" id="about-title">A small group working on low-level security.</h2>
-    </div>
-    <div class="band-text">
-      <p class="body">Sparx is a small group working on low-level security. We publish what we build so others can read it, check it and reuse it.</p>
-      <p class="body">Found a bug or want to help? Open an issue on the repo it is about, or write to <a href="mailto:contact@sparx.foundation">contact@sparx.foundation</a>. A person reads it.</p>
-    </div>
-  </div></section>
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <table>
+      <thead>
+        <tr><th scope="col">name</th><th scope="col">type</th><th scope="col">lang</th><th scope="col">license</th><th scope="col">status</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row"><a href="https://github.com/Sparx-Foundation/KEYED-HWID" rel="noopener noreferrer">KEYED-HWID</a></th>
+          <td>library</td><td>Rust</td><td>Apache-2.0</td>
+          <td><span class="st on">active</span></td>
+        </tr>
+        <tr class="desc"><td colspan="5">Hardware ID for Rust that never stores raw serials. Each component is hashed with a key, and a machine is still recognised after a disk or network card swap.</td></tr>
+        <tr>
+          <th scope="row">HWID Lab</th>
+          <td>test harness</td><td>Rust</td><td>MIT / Apache-2.0</td>
+          <td><span class="st dev">in development</span></td>
+        </tr>
+        <tr class="desc"><td colspan="5">Tests whether KEYED-HWID notices spoofed, cloned or replayed hardware IDs. 17 scenarios, from a new SSD to a full spoof. Read-only: it never changes the system, altered values only exist in memory.</td></tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/Sparx-Foundation/zigil" rel="noopener noreferrer">zigil</a></th>
+          <td>library, cli</td><td>C++</td><td>MIT</td>
+          <td><span class="st on">active</span></td>
+        </tr>
+        <tr class="desc"><td colspan="5">x86-64 pattern scanner that matches decoded instructions instead of bytes. You write the assembly you mean, with typed wildcards and captures, and the pattern survives the register changes that break a byte signature.</td></tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/Sparx-Foundation/zidro" rel="noopener noreferrer">zidro</a></th>
+          <td>application</td><td>Rust</td><td>AGPL-3.0</td>
+          <td><span class="st dev">in development</span></td>
+        </tr>
+        <tr class="desc"><td colspan="5">Memory tool in the spirit of Cheat Engine: value and pointer scanner, disassembler, structure dissector and JavaScript scripting. Runs on Windows, Linux and macOS, and uses zigil for instruction patterns.</td></tr>
+        <tr>
+          <th scope="row"><a href="https://github.com/Sparx-Foundation/RegistryGuard" rel="noopener noreferrer">RegistryGuard</a></th>
+          <td>library</td><td>C++</td><td>MIT</td>
+          <td><span class="st">idle</span></td>
+        </tr>
+        <tr class="desc"><td colspan="5">Watches Windows registry values from a background thread and calls back when one leaves its allowed set.</td></tr>
+      </tbody>
+    </table>
+    <p class="more">Everything else, including archived work, is on <a href="https://github.com/Sparx-Foundation" rel="noopener noreferrer">GitHub</a>.</p>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About</h2>
+    <p>Sparx is a small group working on low-level security. We publish what we build so others can read it, check it and reuse it.</p>
+    <p>Found a bug or want to help? Open an issue on the repo it is about, or write to <a href="mailto:contact@sparx.foundation">contact@sparx.foundation</a>. A person reads it.</p>
+  </section>
 </main>
 
-<footer class="foot"><div class="wrap foot-inner">
+<footer class="foot"><div class="wrap bar">
   <span>sparx.foundation</span>
-  <nav aria-label="Footer"><a href="https://github.com/Sparx-Foundation" rel="noopener noreferrer">github</a><a href="mailto:contact@sparx.foundation">contact</a></nav>
   <span>2026</span>
-  <span class="foot-mark">SPARX-FOUNDATION(7)</span>
 </div></footer>
 </body>
 </html>
