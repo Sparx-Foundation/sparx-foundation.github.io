@@ -39,6 +39,20 @@ a:hover{text-decoration-color:var(--accent)}
 .head nav a:hover{color:var(--fg)}
 .foot{border-top:1px solid var(--line);color:var(--muted)}
 .foot .bar{font-size:13px}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+.foot a{color:var(--muted);text-decoration:none}
+.foot a:hover{color:var(--fg)}
+.head nav a[aria-current="page"]{color:var(--fg)}
+
+/* legal pages */
+.doc article{max-width:68ch;padding:56px 0 72px}
+.doc h1{margin-bottom:16px;font-size:38px}
+.doc .lead{margin-bottom:8px;color:var(--muted)}
+.doc h2{margin:40px 0 12px;font-size:19px}
+.doc p+p{margin-top:12px}
+.doc address{font-style:normal}
+.doc address+p{margin-top:12px}
+.doc a{text-decoration-color:rgba(63,230,247,.45)}
 
 /* sections */
 section{padding:56px 0;border-bottom:1px solid var(--line)}
@@ -76,6 +90,8 @@ tr.desc:last-child td{border-bottom:0}
   .bar{padding-top:12px;padding-bottom:12px}
   section{padding:40px 0}
   h1{font-size:32px}
+  .doc h1{font-size:30px}
+  .doc article{padding:40px 0 56px}
   .meta,.defs{grid-template-columns:minmax(0,1fr);gap:2px}
   .meta dd,.defs dd{margin-bottom:12px}
   /* table rows stack instead of scrolling sideways */
