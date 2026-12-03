@@ -103,3 +103,21 @@ tr.desc:last-child td{border-bottom:0}
   tr.desc td{padding-top:6px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Scrollbars on desktop, as in Noctix: thin and dark, cyan while dragged. Touch screens keep their own. */
+@media (pointer:fine){
+  html::-webkit-scrollbar{width:12px;background:var(--bg)}
+  html::-webkit-scrollbar-thumb{min-height:48px;border:3px solid var(--bg);border-radius:999px;background:var(--line)}
+  html::-webkit-scrollbar-thumb:hover{background:var(--muted)}
+  html::-webkit-scrollbar-thumb:active{background:var(--accent)}
+  body *::-webkit-scrollbar{width:10px;height:10px;background:transparent}
+  body *::-webkit-scrollbar-thumb{border:3px solid transparent;border-radius:999px;background:var(--line) padding-box}
+  body *::-webkit-scrollbar-thumb:hover{background:#6e6c66 padding-box}
+  body *::-webkit-scrollbar-thumb:active{background:var(--accent) padding-box}
+  body *::-webkit-scrollbar-corner{background:transparent}
+  /* Firefox has no ::-webkit-scrollbar; in Chromium scrollbar-color would switch the rules above off. */
+  @supports not selector(::-webkit-scrollbar){
+    html{scrollbar-width:thin;scrollbar-color:var(--line) var(--bg)}
+    body *{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+  }
+}
